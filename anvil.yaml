@@ -1,0 +1,12 @@
+correct_dependency_ids: {}
+dependencies: []
+services:
+- source: /runtime/services/tables.yml
+  client_config: {}
+  server_config: {}
+package_name: Geolocator
+name: Clone of Geolocator
+runtime_options: {server_version: python2-sandbox, server_spec: null}
+metadata: {title: Geolocator, description: Custom java widget to trigger geolocation}
+startup_form: Geolocator
+renamed: true

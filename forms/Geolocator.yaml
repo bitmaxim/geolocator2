@@ -1,0 +1,15 @@
+container:
+  type: HtmlTemplate
+  properties: {html: "<script>\n  var geolocator = {\n    startPolling: function()\
+      \ {\n      var form = this; // The jQuery element representing this Form\n \
+      \     if (\"geolocation\" in navigator) {\n        var watchId = navigator.geolocation.watchPosition(function(position)\
+      \ {\n          anvil.call(form, 'update_position', position.coords.latitude,\
+      \ position.coords.longitude);\n        });\n        this.data(\"geoWatch\",\
+      \ watchId);\n      }\n    },\n    stopPolling: function() {\n      var watchId\
+      \ = this.data(\"geoWatch\");\n      if (watchId) {\n        navigator.geolocation.clearWatch(watchId);\n\
+      \      }\n    }\n  };\n</script>"}
+  event_bindings: {show: form_show, hide: form_hide}
+components: []
+custom_component: true
+events:
+- {name: update_location, default_event: true, description: When the user's location is updated}
