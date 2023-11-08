@@ -6,7 +6,7 @@ services:
   server_config: {}
 package_name: Geolocator
 name: Clone of Geolocator
-runtime_options: {server_version: python2-sandbox, server_spec: null, client_version: '2',
+runtime_options: {server_version: python3-full, server_spec: null, client_version: '3',
   version: 2}
 metadata: {title: Geolocator, description: Custom java widget to trigger geolocation}
 startup_form: Geolocator
